@@ -4,5 +4,5 @@
 2. [AutoGluon: Capabilities Tour](https://youtu.be/6oMeD23f74I)
 3. [AutoGluon: Zero to Hero](https://youtu.be/1vjA_p1vpBs)
 4. [NVIDIA RAPIDS: Zero to Hero](https://youtu.be/RhzPrfJNlcw)
-5. [PyCaret: Capabilities Tour](https://youtu.be/BdnHJPXGuLc)
-6. [PyCaret: Zero to Hero](https://youtu.be/vYc4Bw-FzQ8)
+5. [PyCaret: Capabilities Tour](https://youtu.be/_SS5fRTHcUw)
+6. [PyCaret: Zero to Hero](https://youtu.be/q_YStnXv4hY)
